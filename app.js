@@ -39,24 +39,4 @@
       list.appendChild(li);
     });
   });
-
-  each('[data-videos]', function (list) {
-    list.textContent = '';
-    S.videos.forEach(function (v) {
-      var url = clean(v.link), li = el('li', 'video'), a = el('a', 'card'), thumb = el('span', 'thumb');
-      if (url) open(a, url);
-      var id = url.match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/);
-      if (id) {
-        var img = el('img');
-        img.src = 'https://i.ytimg.com/vi/' + id[1] + '/hqdefault.jpg';
-        img.alt = ''; img.loading = 'lazy';
-        thumb.appendChild(img);
-      }
-      a.appendChild(thumb);
-      a.appendChild(el('span', 'video-title', v.title));
-      a.appendChild(el('span', 'video-state', url ? 'Watch' : 'Coming soon'));
-      li.appendChild(a);
-      list.appendChild(li);
-    });
-  });
 })();

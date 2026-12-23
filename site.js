@@ -18,12 +18,5 @@ window.SITE = {
     { title: "Edits", text: "Fast, clean cuts built around sound." },
     { title: "Motion", text: "Titles, shapes and type that move with a reason." },
     { title: "Breakdowns", text: "How a scene was put together, step by step." }
-  ],
-
-  // Paste a YouTube link and its picture appears by itself.
-  videos: [
-    { title: "First video", link: "" },
-    { title: "Second video", link: "" },
-    { title: "Third video", link: "" }
   ]
 };
